@@ -1456,310 +1456,322 @@ export const PRODUCTS: Product[] = [
     unit: "Uni",
     weightTn: 0.06244,
   },
-    {
-    "code": "1036",
-    "name": "PLANCHA LAC A36 8X1200X2400MM P.T.",
-    "weightTn": 0.180852
+  {
+    code: "1036",
+    name: "PLANCHA LAC A36 8X1200X2400MM P.T.",
+    weightTn: 0.180852,
   },
   {
-    "code": "11611",
-    "name": "PLANCHA LAC A36 12X3000X6000MM P.T.",
-    "weightTn": 1.696
+    code: "11611",
+    name: "PLANCHA LAC A36 12X3000X6000MM P.T.",
+    weightTn: 1.696,
   },
   {
-    "code": "10476",
-    "name": "PLANCHA GALV ESTRIADA 2.0 X 1200 X 2400 MM",
-    "weightTn": 0.049738
+    code: "10476",
+    name: "PLANCHA GALV ESTRIADA 2.0 X 1200 X 2400 MM",
+    weightTn: 0.049738,
   },
   {
-    "code": "10478",
-    "name": "PLANCHA GALV ESTRIADA 2.9 X 1200 X 2400 MM",
-    "weightTn": 0.071369
+    code: "10478",
+    name: "PLANCHA GALV ESTRIADA 2.9 X 1200 X 2400 MM",
+    weightTn: 0.071369,
   },
   {
-    "code": "0302",
-    "name": "PLANCHA LAC A36 16X1500X6000MM P.T.",
-    "weightTn": 1.1305
+    code: "0302",
+    name: "PLANCHA LAC A36 16X1500X6000MM P.T.",
+    weightTn: 1.1305,
   },
   {
-    "code": "11627",
-    "name": "PLANCHA LAC A36 16.0X3000X6000MM P.T.",
-    "weightTn": 2.261
+    code: "11627",
+    name: "PLANCHA LAC A36 16.0X3000X6000MM P.T.",
+    weightTn: 2.261,
   },
   {
-    "code": "5341",
-    "name": "PLANCHA LAC A709 GR50 12X1200X2400MM P.T.",
-    "weightTn": 0.27125
+    code: "5341",
+    name: "PLANCHA LAC A709 GR50 12X1200X2400MM P.T.",
+    weightTn: 0.27125,
   },
   {
-    "code": "7288",
-    "name": "PLANCHA LAC A709 GR50 16X1500X6000MM P.T.",
-    "weightTn": 1.131
+    code: "7288",
+    name: "PLANCHA LAC A709 GR50 16X1500X6000MM P.T.",
+    weightTn: 1.131,
   },
   {
-    "code": "7442",
-    "name": "PLANCHA ANTIABRASIVA NM500 1/4´´X4´X8´ P.T.",
-    "weightTn": 0.149
+    code: "7442",
+    name: "PLANCHA ANTIABRASIVA NM500 1/4´´X4´X8´ P.T.",
+    weightTn: 0.149,
   },
   {
-    "code": "9170",
-    "name": "BOBINA LAC 1.20X1199MM",
-    "weightTn": 54.02
+    code: "9170",
+    name: "BOBINA LAC 1.20X1199MM",
+    weightTn: 54.02,
   },
   {
-    "code": "8510",
-    "name": "BOBINA GALVANIZADA 0.60X1200MM",
-    "weightTn": 41.136
+    code: "8510",
+    name: "BOBINA GALVANIZADA 0.60X1200MM",
+    weightTn: 41.136,
   },
   {
-    "code": "8528",
-    "name": "BOBINA GALVANIZADA 0.85X1200MM",
-    "weightTn": 122.676
+    code: "8528",
+    name: "BOBINA GALVANIZADA 0.85X1200MM",
+    weightTn: 122.676,
   },
   {
-    "code": "8558",
-    "name": "BOBINA GALVANIZADA 1.45X1200MM",
-    "weightTn": 92.076
+    code: "8558",
+    name: "BOBINA GALVANIZADA 1.45X1200MM",
+    weightTn: 92.076,
   },
   {
-    "code": "11382",
-    "name": "BOBINA GALVANIZADA 2.40X1200MM",
-    "weightTn": 22.086
+    code: "11382",
+    name: "BOBINA GALVANIZADA 2.40X1200MM",
+    weightTn: 22.086,
   },
   {
-    "code": "8847",
-    "name": "BOBINA GALVANIZADA ROJO 3020 0.17X900MM",
-    "weightTn": 239.425
+    code: "8847",
+    name: "BOBINA GALVANIZADA ROJO 3020 0.17X900MM",
+    weightTn: 239.425,
   },
   {
-    "code": "11628",
-    "name": "COBERTURA ALUZINC BLANCO RAL9003 JJTR4 0.45X40X1.02MX4.7M P.T.",
-    "weightTn": 0.020257
+    code: "11628",
+    name: "COBERTURA ALUZINC BLANCO RAL9003 JJTR4 0.45X40X1.02MX4.7M P.T.",
+    weightTn: 0.020257,
   },
   {
-    "code": "11629",
-    "name": "COBERTURA ALUZINC BLANCO RAL9003 JJTR4 0.45X40X1.02MX5.8M P.T.",
-    "weightTn": 0.025
+    code: "11629",
+    name: "COBERTURA ALUZINC BLANCO RAL9003 JJTR4 0.45X40X1.02MX5.8M P.T.",
+    weightTn: 0.025,
   },
   {
-    "code": "11630",
-    "name": "COBERTURA ALUZINC BLANCO RAL9003 JJTR4 0.45X40X1.02MX7M P.T.",
-    "weightTn": 0.030234
+    code: "11630",
+    name: "COBERTURA ALUZINC BLANCO RAL9003 JJTR4 0.45X40X1.02MX7M P.T.",
+    weightTn: 0.030234,
   },
   {
-    "code": "5501",
-    "name": "TUBO ACERO LAC A500 GRA Ø1/2´´X1.8X6.0M P.T.",
-    "weightTn": 0.005194
+    code: "5501",
+    name: "TUBO ACERO LAC A500 GRA Ø1/2´´X1.8X6.0M P.T.",
+    weightTn: 0.005194,
   },
   {
-    "code": "5509",
-    "name": "TUBO ACERO CUADRADO LAC A500 GRA 100X3.0X6.0M P.T.",
-    "weightTn": 0.055217
+    code: "5509",
+    name: "TUBO ACERO CUADRADO LAC A500 GRA 100X3.0X6.0M P.T.",
+    weightTn: 0.055217,
   },
   {
-    "code": "5900",
-    "name": "TUBO ACERO CUADRADO LAC A500 GRA 100X4.5X6.0M P.T.",
-    "weightTn": 0.081824
+    code: "5900",
+    name: "TUBO ACERO CUADRADO LAC A500 GRA 100X4.5X6.0M P.T.",
+    weightTn: 0.081824,
   },
   {
-    "code": "10756",
-    "name": "TUBO CUADRADO GALVANIZADO A500 GRA 100X100X2.0X6M P.T.",
-    "weightTn": 0.037
+    code: "10756",
+    name: "TUBO CUADRADO GALVANIZADO A500 GRA 100X100X2.0X6M P.T.",
+    weightTn: 0.037,
   },
   {
-    "code": "5928",
-    "name": "TUBO RECTANGULAR GALV 120 LAC A500 GRA 40X80X2.5X6M P.T.",
-    "weightTn": 0.028169
+    code: "5928",
+    name: "TUBO RECTANGULAR GALV 120 LAC A500 GRA 40X80X2.5X6M P.T.",
+    weightTn: 0.028169,
   },
   {
-    "code": "10691",
-    "name": "TUBO RECTANGULAR GALVANIZADO A500 GRA 50X100X3.0X6M P.T.",
-    "weightTn": 0.041083
+    code: "10691",
+    name: "TUBO RECTANGULAR GALVANIZADO A500 GRA 50X100X3.0X6M P.T.",
+    weightTn: 0.041083,
   },
   {
-    "code": "5539",
-    "name": "TUBO RECTANGULAR GALVANIZADO 120 A500 GRA 50X100X4.5X6 P.T.",
-    "weightTn": 0.062435
+    code: "5539",
+    name: "TUBO RECTANGULAR GALVANIZADO 120 A500 GRA 50X100X4.5X6 P.T.",
+    weightTn: 0.062435,
   },
   {
-    "code": "11634",
-    "name": "EJE SAE 1020 Ø50MM X3.820M",
-    "weightTn": 0.059
+    code: "11634",
+    name: "EJE SAE 1020 Ø50MM X3.820M",
+    weightTn: 0.059,
   },
   {
-    "code": "11635",
-    "name": "EJE SAE 1020 Ø50MM X4.050M",
-    "weightTn": 0.062
+    code: "11635",
+    name: "EJE SAE 1020 Ø50MM X4.050M",
+    weightTn: 0.062,
   },
   {
-    "code": "11636",
-    "name": "EJE SAE 1020 Ø50MM X4.720M",
-    "weightTn": 0.073
+    code: "11636",
+    name: "EJE SAE 1020 Ø50MM X4.720M",
+    weightTn: 0.073,
   },
   {
-    "code": "11637",
-    "name": "EJE SAE 1020 Ø50MM X4.940M",
-    "weightTn": 0.076
+    code: "11637",
+    name: "EJE SAE 1020 Ø50MM X4.940M",
+    weightTn: 0.076,
   },
   {
-    "code": "11638",
-    "name": "EJE SAE 1020 Ø50MM X4.960M",
-    "weightTn": 0.076
+    code: "11638",
+    name: "EJE SAE 1020 Ø50MM X4.960M",
+    weightTn: 0.076,
   },
   {
-    "code": "11639",
-    "name": "EJE SAE 1020 Ø50MM X4.080M",
-    "weightTn": 0.063
+    code: "11639",
+    name: "EJE SAE 1020 Ø50MM X4.080M",
+    weightTn: 0.063,
   },
   {
-    "code": "11640",
-    "name": "EJE SAE 1045 Ø200MM X4.200M",
-    "weightTn": 1.036
+    code: "11640",
+    name: "EJE SAE 1045 Ø200MM X4.200M",
+    weightTn: 1.036,
   },
   {
-    "code": "11641",
-    "name": "EJE SAE 1045 Ø200MM X4.300M",
-    "weightTn": 1.06
+    code: "11641",
+    name: "EJE SAE 1045 Ø200MM X4.300M",
+    weightTn: 1.06,
   },
   {
-    "code": "11642",
-    "name": "EJE SAE 1045 Ø200MM X4.400M",
-    "weightTn": 1.085
+    code: "11642",
+    name: "EJE SAE 1045 Ø200MM X4.400M",
+    weightTn: 1.085,
   },
   {
-    "code": "11643",
-    "name": "EJE SAE 1045 Ø200MM X4.900M",
-    "weightTn": 1.208
+    code: "11643",
+    name: "EJE SAE 1045 Ø200MM X4.900M",
+    weightTn: 1.208,
   },
   {
-    "code": "11644",
-    "name": "EJE SAE 1045 Ø200MM X5.770M",
-    "weightTn": 1.423
+    code: "11644",
+    name: "EJE SAE 1045 Ø200MM X5.770M",
+    weightTn: 1.423,
   },
   {
-    "code": "11645",
-    "name": "EJE SAE 1045 Ø200MM X5.800M",
-    "weightTn": 1.43025
+    code: "11645",
+    name: "EJE SAE 1045 Ø200MM X5.800M",
+    weightTn: 1.43025,
   },
   {
-    "code": "11647",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.75M",
-    "weightTn": 0.091
+    code: "11647",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.75M",
+    weightTn: 0.091,
   },
   {
-    "code": "11648",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.50M",
-    "weightTn": 0.087
+    code: "11648",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.50M",
+    weightTn: 0.087,
   },
   {
-    "code": "11649",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.48M",
-    "weightTn": 0.087
+    code: "11649",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.48M",
+    weightTn: 0.087,
   },
   {
-    "code": "11650",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.47M",
-    "weightTn": 0.087
+    code: "11650",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.47M",
+    weightTn: 0.087,
   },
   {
-    "code": "11651",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.36M",
-    "weightTn": 0.085
+    code: "11651",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.36M",
+    weightTn: 0.085,
   },
   {
-    "code": "11652",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.25M",
-    "weightTn": 0.083
+    code: "11652",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.25M",
+    weightTn: 0.083,
   },
   {
-    "code": "11653",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X5.07M",
-    "weightTn": 0.08
+    code: "11653",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X5.07M",
+    weightTn: 0.08,
   },
   {
-    "code": "11654",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X4.55M",
-    "weightTn": 0.072
+    code: "11654",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X4.55M",
+    weightTn: 0.072,
   },
   {
-    "code": "11655",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X4.10M",
-    "weightTn": 0.065
+    code: "11655",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X4.10M",
+    weightTn: 0.065,
   },
   {
-    "code": "11656",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X3.43M",
-    "weightTn": 0.054
+    code: "11656",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X3.43M",
+    weightTn: 0.054,
   },
   {
-    "code": "11657",
-    "name": "EJE SAE 1045 CALIBRADO 2´´ X3.38M",
-    "weightTn": 0.053
+    code: "11657",
+    name: "EJE SAE 1045 CALIBRADO 2´´ X3.38M",
+    weightTn: 0.053,
   },
   {
-    "code": "11658",
-    "name": "BARRA ACERO REDONDA LISA A36 Ø1 1/4´´X5.8M",
-    "weightTn": 0.036041
+    code: "11658",
+    name: "BARRA ACERO REDONDA LISA A36 Ø1 1/4´´X5.8M",
+    weightTn: 0.036041,
   },
   {
-    "code": "2562",
-    "name": "TEE A36 20MMX3MMX6M.",
-    "weightTn": 0.00528
+    code: "2562",
+    name: "TEE A36 20MMX3MMX6M.",
+    weightTn: 0.00528,
   },
   {
-    "code": "1216",
-    "name": "CANAL U-3´´ X 4.10 LBS/PIE X 6M",
-    "weightTn": 0.036716
+    code: "1216",
+    name: "CANAL U-3´´ X 4.10 LBS/PIE X 6M",
+    weightTn: 0.036716,
   },
   {
-    "code": "3954",
-    "name": "EJE SAE 1018 CALIBRADO 1/2´´(12.7)",
-    "weightTn": 11.436
+    code: "3954",
+    name: "EJE SAE 1018 CALIBRADO 1/2´´(12.7)",
+    weightTn: 11.436,
   },
   {
-    "code": "6422",
-    "name": "EJE SAE 1018 CALIBRADO 3/4´´(19.05)",
-    "weightTn": 2.056
+    code: "6422",
+    name: "EJE SAE 1018 CALIBRADO 3/4´´(19.05)",
+    weightTn: 2.056,
   },
   {
-    "code": "3955",
-    "name": "EJE SAE 1018 CALIBRADO 1´´(25.4)",
-    "weightTn": 10.927
+    code: "3955",
+    name: "EJE SAE 1018 CALIBRADO 1´´(25.4)",
+    weightTn: 10.927,
   },
   {
-    "code": "6423",
-    "name": "EJE SAE 1018 CALIBRADO 1 1/4´´(31.75)",
-    "weightTn": 10.88
+    code: "6423",
+    name: "EJE SAE 1018 CALIBRADO 1 1/4´´(31.75)",
+    weightTn: 10.88,
   },
   {
-    "code": "3780",
-    "name": "EJE SAE 1018 CALIBRADO 1 1/2´´(38.1)",
-    "weightTn": 10.744
+    code: "3780",
+    name: "EJE SAE 1018 CALIBRADO 1 1/2´´(38.1)",
+    weightTn: 10.744,
   },
   {
-    "code": "4046",
-    "name": "EJE SAE 1045 CALIBRADO 1 1/4´´",
-    "weightTn": 2.175
+    code: "4046",
+    name: "EJE SAE 1045 CALIBRADO 1 1/4´´",
+    weightTn: 2.175,
   },
   {
-    "code": "4047",
-    "name": "EJE SAE 1045 CALIBRADO 1 1/2´´",
-    "weightTn": 2.461
+    code: "4047",
+    name: "EJE SAE 1045 CALIBRADO 1 1/2´´",
+    weightTn: 2.461,
   },
   {
-    "code": "7411",
-    "name": "EJE SAE 1045 CALIBRADO 1 3/4´´(44.45)",
-    "weightTn": 10.875
+    code: "7411",
+    name: "EJE SAE 1045 CALIBRADO 1 3/4´´(44.45)",
+    weightTn: 10.875,
   },
   {
-    "code": "4048",
-    "name": "EJE SAE 1045 CALIBRADO 2´´",
-    "weightTn": 16.604
+    code: "4048",
+    name: "EJE SAE 1045 CALIBRADO 2´´",
+    weightTn: 16.604,
   },
   {
-    "code": "7835",
-    "name": "VIGA H A572 GR50/A992 W-14´´X 34LBS/PIE X 20´ P.T.",
-    "weightTn": 0.308
+    code: "7835",
+    name: "VIGA H A572 GR50/A992 W-14´´X 34LBS/PIE X 20´ P.T.",
+    weightTn: 0.308,
+  },
+  {
+    code: "01030008",
+    name: "DISCO DE CORTE 4.1/2 (1.0) (NORTON)",
+    unit: "Uni",
+    weightTn: 0.0005,
+  },
+  {
+    code: "080901059",
+    name: "TR4 COBERTURA AZUL 0.3MM X 1000MM X 6000MM RAL 5002",
+    unit: "Uni",
+    weightTn: 0.0177,
   },
   {
     code: "20030158",
