@@ -49,7 +49,7 @@ export function QuoteHeader({
       <div className="mt-2 grid grid-cols-2 gap-2 text-sm text-slate-800">
         <div className="leading-snug">
           <div>
-            Oficina: URB. PORTALES DE JAVIER PRADO, CAL. INGLATERRA 224
+            Oficina: QUINTA ETAPA DE LOS PORTALES DE JAVIER PRADO, CALLE FRANCIA 117, ATE
           </div>
           <div>Teléfono: 993 005 717</div>
           <div>
